@@ -8,8 +8,12 @@ Welcome to the 7376212CT109 wiki!
 4)Installed the Postman extension in vscode
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/611bf53d-1dcf-4791-9163-20d64b437abb)
 5)Installed the Golang 
+
+
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b4aa9b8e-e770-4986-a7e6-ec4a85819744)
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/4f1aac77-9e4e-458f-a7d4-ca2dd9410afe)
+
+
 6)Installed the Docker Deskstop 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/7834a53f-97e5-4569-8f5f-8d47d2db7b48)
 
