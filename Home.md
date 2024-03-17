@@ -55,13 +55,33 @@ Output of created file
 
 12)Printed the output using URL in Postman
 
-Output 1
+Output 1 in postman
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/d8720216-2f5b-4cc3-9134-b50d87fa25f3)
 
-Output 2
+Output1 in browser
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/7e9a91af-7df6-4640-9353-285579177213)
+
+
+Output 2 in postman
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b4c23263-e503-4ee9-89c9-1e5d48bc6ee7)
+
+Output in browser
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/267a0b8c-2ff8-4a12-8905-05f64a171281)
+
+
+Output 3
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/aa094dde-d85d-48ac-a640-aff50db1bdc2)
+
+Output 4
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/0a94f3c8-8134-46bd-8efa-0e0acfe35af2)
+
+
 
 
 
