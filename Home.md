@@ -99,7 +99,7 @@ Output 5 in browser
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/becfed6e-5fb4-4f28-be2c-2ee751a0e12b)
 
 
-
+Created images in docker (reduced images using multistage)
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/9e6960b0-e4dc-4f96-8961-c83525bec60e)
 
