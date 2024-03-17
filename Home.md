@@ -99,7 +99,7 @@ Output 5 in browser
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/becfed6e-5fb4-4f28-be2c-2ee751a0e12b)
 
 
-Created images in docker (reduced images using multistage)
+13)Created images in docker (reduced images using multistage)
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/9e6960b0-e4dc-4f96-8961-c83525bec60e)
 
@@ -115,5 +115,16 @@ Created images in docker (reduced images using multistage)
 
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/255a2626-685a-4536-ab7f-47e37414ff5c)
+
+
+14)Pushing the file in github
+
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/79510999-ba23-4620-9f62-057a5ca3be39)
+
+
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/6afcdf31-df50-4020-893e-e8ca97b43d56)
+
 
 
