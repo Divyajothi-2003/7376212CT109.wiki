@@ -73,14 +73,30 @@ Output 2 in browser
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/267a0b8c-2ff8-4a12-8905-05f64a171281)
 
 
-Output 3
+Output 3 in postman
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/aa094dde-d85d-48ac-a640-aff50db1bdc2)
 
-Output 4
+Output 3 in browser
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/2e7c58ab-02c4-4352-a552-dec971282151)
+
+
+Output 4 in postman
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/0a94f3c8-8134-46bd-8efa-0e0acfe35af2)
 
+Output 4 in browser
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/db955026-2286-407a-bc61-29048a4a669b)
+
+Output 5 in postman
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/57c4fca8-d79d-4702-aad5-45ab610649a5)
+
+Output 5 in browser
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/becfed6e-5fb4-4f28-be2c-2ee751a0e12b)
 
 
 
