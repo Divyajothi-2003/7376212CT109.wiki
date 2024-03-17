@@ -104,7 +104,13 @@ Output 5 in browser
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/9e6960b0-e4dc-4f96-8961-c83525bec60e)
 
 
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b210406d-484d-48dc-a9aa-7e6e56323ed0)
+
+
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/7a57e3a2-d1e2-49bb-b841-59fa9d570639)
+
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/0776f032-cbb0-4fe4-a383-e0f0e1a131a5)
 
 
 
