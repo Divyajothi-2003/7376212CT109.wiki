@@ -68,7 +68,7 @@ Output 2 in postman
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b4c23263-e503-4ee9-89c9-1e5d48bc6ee7)
 
-Output in browser
+Output 2 in browser
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/267a0b8c-2ff8-4a12-8905-05f64a171281)
 
