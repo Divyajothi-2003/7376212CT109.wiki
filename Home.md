@@ -17,17 +17,28 @@ Welcome to the 7376212CT109 wiki!
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b4aa9b8e-e770-4986-a7e6-ec4a85819744)
 
-6)Programmed Hello world program in go language
+6)Installed the Docker Deskstop 
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/7834a53f-97e5-4569-8f5f-8d47d2db7b48)
+
+
+7)Programmed Hello world program in go language
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/59f0adf6-3121-44f2-ba8e-ba18f2f0ef6e)
 
 
-
+8)OUTPUT of the program
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/aba1f9b7-2da0-475b-8c57-b2cd2d36b8ed)
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/4f1aac77-9e4e-458f-a7d4-ca2dd9410afe)
 
+9)Building the exe of that program
 
-6)Installed the Docker Deskstop 
-![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/7834a53f-97e5-4569-8f5f-8d47d2db7b48)
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/eb4453a0-7e92-4b3f-8b08-0c12d0238cca)
+Output of created file
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/d5856639-5a11-4bfd-999a-4bb115f708f5)
+
+
+
 
