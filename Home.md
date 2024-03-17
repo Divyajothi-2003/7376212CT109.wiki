@@ -37,6 +37,8 @@ Welcome to the 7376212CT109 wiki!
 9)Building the exe of that program
 
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/eb4453a0-7e92-4b3f-8b08-0c12d0238cca)
+
+
 Output of created file
 
 
