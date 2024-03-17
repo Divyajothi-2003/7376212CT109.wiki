@@ -45,5 +45,26 @@ Output of created file
 ![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/d5856639-5a11-4bfd-999a-4bb115f708f5)
 
 
+10)Created the module to reuse the code
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/65d461fb-9f38-40b4-99bd-4e1789c8dc82)
+
+11)After creating the module in http-server created the main.go file 
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/1394904b-e0ef-4220-b4da-f203fc72e750)
+
+12)Printed the output using URL in Postman
+
+Output 1
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/d8720216-2f5b-4cc3-9134-b50d87fa25f3)
+
+Output 2
+
+![image](https://github.com/Divyajothi-2003/7376212CT109/assets/133387750/b4c23263-e503-4ee9-89c9-1e5d48bc6ee7)
+
+
+
+
 
 
